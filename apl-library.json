@@ -1,20 +1,20 @@
 {
-  "name": "taxjar",
-  "package": "taxjar",
-  "version": "1.0.0",
-  "title": "مكتبة taxjar — مكتبة taxjar للغة APL للغة APL",
-  "description": "مكتبة taxjar للغة APL. كلمات عربية للغة APL تلف حزمة taxjar.",
-  "entry": "taxjar_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "taxjar"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "taxjar"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-taxjar"
+ "name": "taxjar",
+ "package": "taxjar",
+ "version": "1.0.0",
+ "title": "مكتبة taxjar للغة APL",
+ "description": "مكتبة taxjar للغة APL. كلمات عربية للغة APL تلف حزمة taxjar.",
+ "entry": "taxjar_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "taxjar"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "taxjar"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-taxjar"
 }
